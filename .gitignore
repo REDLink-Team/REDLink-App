@@ -1,0 +1,8 @@
+.DS_Store
+.classpath
+.project
+.settings/
+build/
+target/
+**/META-INF/MANIFEST.MF
+**/WEB-INF/lib/
